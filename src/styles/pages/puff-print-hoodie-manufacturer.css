@@ -4,14 +4,22 @@
   min-width: 980px;
 }
 
-/* Content images sit beside the intro paragraph instead of stacking above
-   the rest of the section. The six style cards keep their own grid. */
+/* Content images sit beside the heading and intro paragraph, with the copy
+   block centered against the figure. The six style cards keep their own grid. */
 .bh-media-row {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 48px;
   align-items: center;
   margin: 8px 0 32px;
+}
+
+.bh-media-copy {
+  min-width: 0;
+}
+
+.bh-media-row .section-h2 {
+  margin: 0 0 20px;
 }
 
 .bh-media-row .section-lead {
