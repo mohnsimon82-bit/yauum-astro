@@ -15,6 +15,8 @@
 //   - 邮箱 mumu@yauum.com、电话/WhatsApp +8615733728976：全站联系方式
 //   - 不写认证、产能、MOQ 数值、交期、客户案例、社媒账号（未确认/未搭建）。
 
+import { blankHoodiesNoindex } from "./indexing.mjs";
+
 export const SITE = {
   origin: "https://yauum.com",
   name: "Yauum",
@@ -42,6 +44,8 @@ export type SeoData = {
   ogImageHeight: number;
   /** 只允许显式配置（当前全站为公开可索引页面，不设置） */
   noindex?: boolean;
+  /** 自定义 robots 内容；缺省时 noindex 页面使用 "noindex, nofollow" */
+  robots?: string;
   /** 结构化数据，全部在初始 HTML 输出 */
   jsonLd?: Record<string, unknown>[];
 };
@@ -334,6 +338,132 @@ const RAW_SEO: Record<string, SeoData> = {
     ogImageWidth: 1248,
     ogImageHeight: 1248,
   }),
+
+  // Blank hoodies: English-only and temporarily noindex. The three JSON-LD
+  // blocks are literal so the FAQ text stays identical to the visible FAQ.
+  "/blank-hoodies-manufacturer/": {
+    title: "Blank Hoodies Manufacturer: Custom & Private Label | Yauum",
+    description:
+      "Custom blank hoodies made to your spec: fabric, GSM, fit, hood and private labels. Sample-first production in Dongguan, China. MOQ from 100 pcs.",
+    path: "/blank-hoodies-manufacturer/",
+    ogType: "website",
+    ogImage: abs("/uploads/blank-hoodies-manufacturer/hero-blank-hoodie.webp"),
+    ogImageAlt: "Unbranded heavyweight blank pullover hoodie in a neutral color",
+    ogImageWidth: 1248,
+    ogImageHeight: 1248,
+    noindex: blankHoodiesNoindex,
+    robots: blankHoodiesNoindex ? "noindex, follow" : undefined,
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://yauum.com/blank-hoodies-manufacturer/#breadcrumb",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://yauum.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hoodie Manufacturer",
+            item: "https://yauum.com/hoodie-manufacturer/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Blank Hoodies Manufacturer",
+            item: "https://yauum.com/blank-hoodies-manufacturer/",
+          },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://yauum.com/blank-hoodies-manufacturer/#service",
+        name: "Custom Blank Hoodie Manufacturing",
+        serviceType: "Blank hoodie manufacturing and private label development",
+        provider: { "@id": "https://yauum.com/#organization" },
+        url: "https://yauum.com/blank-hoodies-manufacturer/",
+        description:
+          "Custom blank hoodies developed to the buyer's fabric, GSM, fit and construction, with private label options and sample-first production in Dongguan, China. MOQ starts at 100 pieces.",
+        image:
+          "https://yauum.com/uploads/blank-hoodies-manufacturer/hero-blank-hoodie.webp",
+        inLanguage: "en",
+        audience: {
+          "@type": "BusinessAudience",
+          audienceType: "Private label brands, wholesalers and sourcing teams",
+        },
+        areaServed: ["United States", "Europe", "Australia", "Middle East"],
+        isPartOf: { "@id": "https://yauum.com/#website" },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://yauum.com/blank-hoodies-manufacturer/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Do you sell ready-stock blank hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. Yauum develops custom blank hoodies to your specification and does not hold ready-stock blanks. Each program starts with your brief and an approved sample, so the fabric, fit and details are your own.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the minimum order for custom blank hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The minimum order starts at 100 pieces. The confirmed MOQ depends on fabric, color, construction, washing, labels and the color and size split, and is stated after reviewing your brief.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can I mix colors and sizes to reach the MOQ?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Sizes can be split within an order. Whether several colors can share one minimum depends on the fabric and dyeing route, because each color has its own material requirement. Send your planned split for a confirmed answer.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is a blank hoodie manufacturer cheaper than a wholesaler?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Not always per piece at small quantities. A manufacturer builds a blank to your spec, so you pay for development and a minimum order, but you get your own fabric, fit and labels instead of a catalog blank shared with other sellers.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can I print on the blanks myself after delivery?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Many buyers order fully blank hoodies and decorate in their own market. Tell us at the brief stage so fabric face, label position and packing suit your printing or embroidery method.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you match a blank hoodie I already sell?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, from a physical reference hoodie or a tech pack. We review fabric, measurements and construction, develop a sample and confirm it with you. Exact matching depends on fabric availability, so the sample is the point of approval.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Where is Yauum located and who does it work with?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yauum is a B2B clothing manufacturer in Humen, Dongguan, China. Its design and sample development team has taken on OEM and ODM projects since 2020, serving private label brands, wholesalers, retailers, e-commerce sellers and sourcing teams.",
+            },
+          },
+        ],
+      },
+    ],
+  },
 
   "/t-shirt-manufacturer/": productSeo({
     path: "/t-shirt-manufacturer/",

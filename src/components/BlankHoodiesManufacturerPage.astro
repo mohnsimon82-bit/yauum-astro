@@ -1,0 +1,538 @@
+---
+/**
+ * /blank-hoodies-manufacturer/ (2026-12).
+ *
+ * English-only page, temporarily noindex. Structure and classes are copied from
+ * /hoodie-manufacturer/ (V2Layout + the same section, card, table and inquiry
+ * patterns); page-specific styling is limited to tables and checklist boxes.
+ *
+ * Content is used verbatim from blank-hoodies-manufacturer.md: 1 H1, 12 H2 and
+ * 42 H3. Images are neutral placeholders at the final 1248x1248 paths until
+ * real photos are supplied.
+ */
+import V2Layout from "../layouts/V2Layout.astro";
+import { getSeo } from "../lib/seo";
+import "../styles/pages/hoodie-manufacturer.css";
+import "../styles/pages/blank-hoodies-manufacturer.css";
+
+const IMG = "/uploads/blank-hoodies-manufacturer";
+---
+
+<V2Layout seo={getSeo("/blank-hoodies-manufacturer/")} navCurrent={["/production/", "/hoodie-manufacturer/"]}>
+  <header class="hero">
+    <div class="container">
+      <div class="hero__main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="sep">/</span>
+          <a href="/hoodie-manufacturer/">Hoodie Manufacturer</a>
+          <span class="sep">/</span>
+          <span class="current">Blank Hoodies Manufacturer</span>
+        </nav>
+        <h1 class="section-h1 hero__h1">Blank Hoodies Manufacturer for Private Label Brands</h1>
+        <div class="bh-glance">
+          <p><strong>At a glance</strong></p>
+          <ul>
+            <li><strong>What we make:</strong> Custom blank hoodies developed to your specification, with no brand mark until you add one</li>
+            <li><strong>Styles:</strong> Pullover, zip-up, heavyweight, oversized, boxy, cropped and garment-dyed blanks</li>
+            <li><strong>Minimum order:</strong> Starts at 100 pieces; the confirmed MOQ depends on fabric, color and size split</li>
+            <li><strong>Where:</strong> Yauum garment factory in Humen, Dongguan, China</li>
+            <li><strong>How:</strong> Sample first, then bulk production against the approved sample</li>
+          </ul>
+        </div>
+        <p class="hero__lead">A blank hoodies manufacturer develops plain, unbranded hoodies to a buyer's own fabric, fit and construction requirements, so the finished blank can carry the buyer's labels, prints or embroidery later. Yauum is a B2B clothing manufacturer in Humen, Dongguan, China, building blank hoodie programs for private label brands, wholesalers and sourcing teams.</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="/contact-us/">Send your blank hoodie brief <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <figure>
+          <img src={`${IMG}/hero-blank-hoodie.webp`} alt="Unbranded heavyweight blank pullover hoodie in a neutral color" width="1248" height="1248" loading="eager" fetchpriority="high" />
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <section id="what-is" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Is a Blank Hoodies Manufacturer?</h2>
+        </div>
+      </div>
+      <p class="section-lead">A blank hoodies manufacturer is a factory that produces hoodies without logos, prints or brand labels, built to a buyer's chosen fabric, fit and details. Unlike a stock supplier, a custom blank hoodie manufacturer makes the blank to your specification, so the body, hand feel and measurements become part of your product rather than a generic base.</p>
+
+      <h3 class="section-h3 section-h3--lg">Made to Your Spec, Not Pulled from Stock</h3>
+      <p>Yauum does not sell ready-stock blank hoodies. Each blank hoodie program starts from your brief: the fabric direction, weight, fit, hood shape, pocket, rib and color you want. We develop a sample, you approve it, and that approved sample becomes the reference for every bulk piece. This is the right route when you want a blank that customers cannot find in a wholesale catalog.</p>
+
+      <h3 class="section-h3 section-h3--lg">Blank Hoodies vs. Branded Hoodies</h3>
+      <p>A blank hoodie and a branded hoodie can share the same body. The difference is when the branding is added. Some brands order fully blank hoodies and print in their own market. Others order blanks with a woven neck label and care label only, then decorate in small drops. Many start blank, test demand, and add printing or embroidery on later runs without changing the approved hoodie body.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/blank-vs-branded.webp`} alt="The same hoodie shown blank and with a private label neck label" width="1248" height="1248" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+  <section id="compare" class="section section--dark">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Blank Hoodie Manufacturer vs. Wholesaler vs. Print-on-Demand</h2>
+        </div>
+      </div>
+      <p class="section-lead" style="color:var(--yv-dark-muted);">A custom blank hoodie manufacturer suits buyers who want control over fabric, fit and labels and can order at least 100 pieces per program. A blank apparel wholesaler suits buyers who need stock styles quickly in small quantities. Print-on-demand suits single-unit sales with no inventory. The table compares the three routes.</p>
+      <div class="bh-table-wrap">
+        <table class="bh-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Custom blank hoodie manufacturer</th>
+              <th>Blank apparel wholesaler</th>
+              <th>Print-on-demand</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Typical minimum</td>
+              <td>Starts at 100 pcs at Yauum</td>
+              <td>Often single units or small packs</td>
+              <td>One unit</td>
+            </tr>
+            <tr>
+              <td>Fabric and GSM</td>
+              <td>Chosen by you</td>
+              <td>Fixed catalog options</td>
+              <td>Fixed catalog options</td>
+            </tr>
+            <tr>
+              <td>Fit and measurements</td>
+              <td>Developed to your size chart</td>
+              <td>Fixed catalog sizing</td>
+              <td>Fixed catalog sizing</td>
+            </tr>
+            <tr>
+              <td>Private labels</td>
+              <td>Woven, printed and care labels built in</td>
+              <td>Usually relabeling only</td>
+              <td>Limited or extra cost</td>
+            </tr>
+            <tr>
+              <td>Product exclusivity</td>
+              <td>Your own blank</td>
+              <td>Same blank sold to many buyers</td>
+              <td>Same blank sold to many buyers</td>
+            </tr>
+            <tr>
+              <td>Timing set by</td>
+              <td>Sampling and production plan</td>
+              <td>Warehouse stock</td>
+              <td>Per-order printing</td>
+            </tr>
+            <tr>
+              <td>Best for</td>
+              <td>Private label brands, wholesalers, sourcing teams</td>
+              <td>Promotions, quick merch, testing</td>
+              <td>Creators testing designs</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="styles" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Which Blank Hoodie Styles Can You Develop?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Yauum develops pullover, zip-up, heavyweight, oversized, boxy, cropped and garment-dyed blank hoodies. Each style can be adjusted for fabric, fit, hood and pocket details, so the same base style can serve a streetwear label, a wholesale basics range or a print-ready blank.</p>
+
+      <div class="m-grid m-grid--3">
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-blank-pullover.webp`} alt="Blank pullover hoodie with kangaroo pocket" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Blank Pullover Hoodies</h3>
+          <p>The core blank: a pullover body with a kangaroo pocket and ribbed cuffs and hem. Best for brands building a year-round basics line or a dependable print blank.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-blank-zip-up.webp`} alt="Blank full zip-up hoodie with metal zipper" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Blank Zip-Up Hoodies</h3>
+          <p>Full-zip blanks with split front pockets. Zipper type, puller and tape color are confirmed at sampling. Best for layering pieces and brands that want a second silhouette next to a pullover.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-heavyweight-blank.webp`} alt="Heavyweight blank hoodie showing structured hood" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Heavyweight Blank Hoodies</h3>
+          <p>Dense fleece or French terry bodies with a structured hood and firm rib. Best for premium streetwear brands that want weight and drape to read as quality before any logo is added.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-oversized-boxy-blank.webp`} alt="Oversized boxy blank hoodie with dropped shoulders" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3"><a class="textlink" href="/oversized-hoodie-manufacturer-types-china/">Oversized and Boxy</a> Blank Hoodies</h3>
+          <p>Dropped shoulders, wider bodies and shorter or longer lengths, graded from your measurements. Best for streetwear labels whose fit is part of the brand identity.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-cropped-blank.webp`} alt="Cropped blank hoodie on a model" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Cropped Blank Hoodies</h3>
+          <p>Shortened bodies with adjusted hem rib and sleeve length. Best for women's and unisex streetwear ranges.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-garment-dyed-blank.webp`} alt="Garment-dyed washed blank hoodie in faded color" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Garment-Dyed and Washed Blank Hoodies</h3>
+          <p>Blanks dyed or washed after sewing for a softer hand and a lived-in color. Shade varies naturally between pieces and lots, so the approved sample sets the target. Best for vintage-inspired and premium basics brands.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fabric" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Which Fabric and GSM Should Your Blank Hoodie Use?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Choose blank hoodie fabric by season, intended use and the hand feel you want, then set the GSM. <a class="textlink" href="/fleece-hoodie-manufacturer-types-china/">Brushed fleece</a> gives warmth and a soft interior; French terry breathes better and suits printing. GSM measures fabric weight per square metre, but knit, composition, brushing and finishing change the result as much as weight does.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/fabric-fleece-vs-french-terry.webp`} alt="Close-up of brushed fleece and French terry hoodie fabric" width="1248" height="1248" loading="lazy" />
+      </figure>
+
+      <h3 class="section-h3 section-h3--lg">Brushed Fleece</h3>
+      <p>The reverse is brushed into a soft pile. It traps warmth and feels plush, which suits cold-season and <a class="textlink" href="/best-400-gsm-hoodie-manufacturers-china/">heavyweight blanks</a>. Brushing adds bulk, so measurements are confirmed on the sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">French Terry</h3>
+      <p>The reverse shows small loops. It is lighter in feel, breathes well and keeps a clean, flat face that takes screen printing and embroidery well. A common choice for transitional seasons and print-ready blanks.</p>
+
+      <h3 class="section-h3 section-h3--lg">Cotton vs. Cotton-Blend</h3>
+      <p><a class="textlink" href="/cotton-hoodie-manufacturer-types-china/">High cotton content</a> gives a natural hand and works with garment dyeing and washes. Cotton-polyester blends hold shape, resist shrinkage and pilling better and often cost less. Your target retail price, care expectations and decoration method decide the balance.</p>
+
+      <h3 class="section-h3 section-h3--lg">How GSM, Shrinkage, and Rib Recovery Affect the Final Blank</h3>
+      <p>Two fabrics at the same GSM can feel and wear differently. Shrinkage after washing changes length and width, so it is considered when the pattern is made. Rib recovery decides whether cuffs and hems stay snug after wear. These points are checked on the sample before bulk.</p>
+
+      <div class="bh-table-wrap">
+        <table class="bh-table">
+          <thead>
+            <tr>
+              <th>Use case</th>
+              <th>Fabric direction to discuss</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Year-round basics</td>
+              <td>Mid-weight French terry or fleece, cotton-rich</td>
+            </tr>
+            <tr>
+              <td>Cold-season and premium streetwear</td>
+              <td>Heavier brushed fleece, cotton-rich</td>
+            </tr>
+            <tr>
+              <td>Print-ready blanks</td>
+              <td>French terry with a smooth, flat face</td>
+            </tr>
+            <tr>
+              <td>Vintage or garment-dyed look</td>
+              <td>Cotton-rich fabric suited to dyeing and washing</td>
+            </tr>
+            <tr>
+              <td>Budget-sensitive wholesale basics</td>
+              <td>Cotton-polyester blend fleece</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="checklist" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Should You Confirm Before Sampling a Blank Hoodie?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Confirm fit, measurements, hood, pocket, seams, rib and color before sampling. Clear decisions at this stage mean fewer sample rounds and a bulk order that matches what you approved. Use the checklist below with your brief.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/construction-details.webp`} alt="Blank hoodie construction details: hood, drawcord, pocket and rib" width="1248" height="1248" loading="lazy" />
+      </figure>
+
+      <h3 class="section-h3 section-h3--lg">Fit, Measurements, and Size Range</h3>
+      <ul class="bh-checklist">
+        <li>Target fit: regular, relaxed, oversized, boxy or cropped</li>
+        <li>Size chart or reference hoodie to measure</li>
+        <li>Size range and size split for the order</li>
+        <li>Body length, chest width, shoulder, sleeve length and hem width</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">Hood, Drawcord, and Pocket Construction</h3>
+      <ul class="bh-checklist">
+        <li>Single- or double-layer hood; hood panel shape</li>
+        <li>Drawcord or no drawcord; cord type, eyelets and tips</li>
+        <li>Kangaroo pocket, split pockets, side-seam pockets or none</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">Seams, Ribbing, and Hem Details</h3>
+      <ul class="bh-checklist">
+        <li>Shoulder style: set-in or dropped</li>
+        <li>Side panels or side-seam construction</li>
+        <li>Cuff and hem rib height and stretch</li>
+        <li>Visible stitching and reinforcement points</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">Color Matching for Blank Programs</h3>
+      <ul class="bh-checklist">
+        <li>Color reference: Pantone code, fabric swatch or physical sample</li>
+        <li>Matching rib, drawcord and thread colors</li>
+        <li>Number of colors in the first order</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="private-label" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">How Do You Turn a Blank Hoodie into Your Private Label Product?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Turn a blank hoodie into a private label product by adding your own labels, tags and packaging during production. The blank stays free of external branding, while your neck label, care label, hangtag and bag make it recognizably yours, ready to sell as is or to decorate later.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/private-label-trims.webp`} alt="Private label woven label, care label, hangtag and poly bag for blank hoodies" width="1248" height="1248" loading="lazy" />
+      </figure>
+
+      <h3 class="section-h3 section-h3--lg">Woven Main Labels and Neck Labels</h3>
+      <p>A woven label sewn at the neck, or a printed heat-transfer neck label for a tagless feel. Label size, position and artwork are confirmed with the sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">Care Labels, Size Labels, and Barcodes</h3>
+      <p>Care, size and content labels carry the wording your market requires. You supply or approve the final fiber content, origin, care instructions and barcodes for your market.</p>
+
+      <h3 class="section-h3 section-h3--lg">Hangtags, Poly Bags, and Carton Marks</h3>
+      <p>Branded hangtags, individual poly bags, stickers and carton marks can be planned with the order, so the hoodies arrive ready for your warehouse or retail handoff.</p>
+
+      <h3 class="section-h3 section-h3--lg">Leaving the Blank Ready for Printing or Embroidery</h3>
+      <p>If you plan to decorate later, tell us at the brief stage. Fabric face, label placement and packing can be planned so the blank is easy to print or embroider in your own market.</p>
+    </div>
+  </section>
+
+  <section id="choose" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">How to Choose a Blank Hoodies Manufacturer</h2>
+        </div>
+      </div>
+      <p class="section-lead">Choose a blank hoodies manufacturer by checking whether it develops blanks to your spec, approves a sample before bulk, states its minimum order clearly and can show real production work. Ask the questions below before requesting quotes, then judge the first sample against your brief.</p>
+
+      <h3 class="section-h3 section-h3--lg">Questions to Ask Before You Request a Quote</h3>
+      <ul>
+        <li>Do you develop blanks to my fabric and fit, or only sell stock bodies?</li>
+        <li>What is the minimum order, and how do colors and sizes affect it?</li>
+        <li>Will the approved sample be the reference for bulk production?</li>
+        <li>Which private label items can be included?</li>
+        <li>What information do you need to quote accurately?</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">What to Check in the First Sample</h3>
+      <ul>
+        <li>Measurements against your size chart at key points</li>
+        <li>Fabric weight, hand feel, reverse and recovery of the rib</li>
+        <li>Hood shape, drawcord, pocket placement and stitching</li>
+        <li>Color against your reference under consistent light</li>
+        <li>Labels: position, size and wording</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">Red Flags When Comparing Suppliers</h3>
+      <ul>
+        <li>A low price quoted before fabric, fit and quantity are known</li>
+        <li>No sample, or a sample made from different fabric than bulk</li>
+        <li>Fixed promises on timing before the order is reviewed</li>
+        <li>Certification or capacity claims without documents</li>
+        <li>Unwillingness to show real production photos or video</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="moq" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Affects MOQ and Unit Price for Blank Hoodies?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Blank hoodie MOQ at Yauum starts at 100 pieces. The confirmed minimum and the unit price depend on fabric, color, construction, washing, labels and the color and size split. A quote is accurate only once these details are known, which is why the brief and sample come first.</p>
+
+      <h3 class="section-h3 section-h3--lg">MOQ Starts at 100 Pieces</h3>
+      <p>The 100-piece starting point applies to a defined hoodie program. More colors, custom-dyed fabric or special trims can raise the minimum because each material has its own supplier requirements. Send your planned colors and size split so the confirmed MOQ can be stated before sampling.</p>
+
+      <h3 class="section-h3 section-h3--lg">Fabric, Construction, and Finish Cost Drivers</h3>
+      <ul>
+        <li>Fabric composition, weight and whether it is stock or custom-dyed</li>
+        <li>Fit and pattern complexity, panels and pockets</li>
+        <li>Hood construction, zippers and hardware</li>
+        <li>Garment dyeing or washing</li>
+        <li>Labels, hangtags and packaging</li>
+        <li>Order quantity per style and color</li>
+      </ul>
+
+      <h3 class="section-h3 section-h3--lg">How to Compare Blank Hoodie Quotes</h3>
+      <p>Compare quotes only when they describe the same hoodie: the same fabric composition and weight, fit, construction, labels and packing. A lower price often reflects a lighter fabric, simpler construction or fewer trims rather than a better deal.</p>
+    </div>
+  </section>
+
+  <section id="process" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">How Does a Blank Hoodie Order Move from Brief to Bulk?</h2>
+        </div>
+      </div>
+      <p class="section-lead">A blank hoodie order moves through five steps: brief, material confirmation, sample review, bulk reference approval, then production, inspection and packing. Only a mutually confirmed sample and specification serves as the bulk reference, which keeps bulk hoodies consistent with what you approved.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/sample-review.webp`} alt="Measuring a blank hoodie sample against the size chart" width="1248" height="1248" loading="lazy" />
+      </figure>
+
+      <h3 class="section-h3 section-h3--lg">1. Send Your Reference or Tech Pack</h3>
+      <p><strong>What you provide:</strong> product photos or a tech pack, size chart, target fit, fabric or GSM preference, colors, quantity, label files, destination market and target timing.</p>
+
+      <h3 class="section-h3 section-h3--lg">2. Confirm Materials and Details</h3>
+      <p><strong>What you provide:</strong> approval of fabric weight, color, hand feel, trims, drawcords, zippers, stitching and labels proposed for the sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">3. Review the Sample</h3>
+      <p><strong>What you provide:</strong> one consolidated set of comments on fit, key measurements, workmanship, fabric behavior and branding details, with photos where useful.</p>
+
+      <h3 class="section-h3 section-h3--lg">4. Approve the Bulk Reference</h3>
+      <p><strong>What you provide:</strong> written approval of the final sample and specification, which becomes the reference for bulk production.</p>
+
+      <h3 class="section-h3 section-h3--lg">5. Production, Inspection, and Packing</h3>
+      <p><strong>What you provide:</strong> packing instructions, carton assortment and shipping details. We share production updates and inspection and packing photos on request.</p>
+    </div>
+  </section>
+
+  <section id="quality" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Is Checked Before Your Blank Hoodies Ship?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Blank hoodies are checked at four points: incoming fabric, sewing in progress, the finished garment and the pack-out. Each check compares the hoodies with the approved sample and specification, so problems are found before packing rather than after delivery.</p>
+
+      <figure class="bh-figure">
+        <img src={`${IMG}/inspection-packing.webp`} alt="Inspecting and folding finished blank hoodies before packing" width="1248" height="1248" loading="lazy" />
+      </figure>
+
+      <h3 class="section-h3 section-h3--lg">Incoming Fabric</h3>
+      <p>Fabric color, weight, hand feel and visible defects are compared with the approved material reference before cutting.</p>
+
+      <h3 class="section-h3 section-h3--lg">In-Line Sewing</h3>
+      <p>Seams, stitching, hood and pocket placement, rib attachment and label positions are checked while hoodies are being sewn.</p>
+
+      <h3 class="section-h3 section-h3--lg">Finished Garment and Measurements</h3>
+      <p>Finished hoodies are checked for appearance, workmanship and key measurements against the approved specification.</p>
+
+      <h3 class="section-h3 section-h3--lg">Pack-Out and Carton Assortment</h3>
+      <p>Folding, bagging, labels, carton quantities and assortment are verified against your packing instructions before shipment preparation.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Blank Hoodies Manufacturer FAQ</h2>
+        </div>
+      </div>
+      <div class="bh-faq">
+        <h3 class="section-h3 section-h3--lg">Do you sell ready-stock blank hoodies?</h3>
+        <p>No. Yauum develops custom blank hoodies to your specification and does not hold ready-stock blanks. Each program starts with your brief and an approved sample, so the fabric, fit and details are your own.</p>
+
+        <h3 class="section-h3 section-h3--lg">What is the minimum order for custom blank hoodies?</h3>
+        <p>The minimum order starts at 100 pieces. The confirmed MOQ depends on fabric, color, construction, washing, labels and the color and size split, and is stated after reviewing your brief.</p>
+
+        <h3 class="section-h3 section-h3--lg">Can I mix colors and sizes to reach the MOQ?</h3>
+        <p>Sizes can be split within an order. Whether several colors can share one minimum depends on the fabric and dyeing route, because each color has its own material requirement. Send your planned split for a confirmed answer.</p>
+
+        <h3 class="section-h3 section-h3--lg">Is a blank hoodie manufacturer cheaper than a wholesaler?</h3>
+        <p>Not always per piece at small quantities. A manufacturer builds a blank to your spec, so you pay for development and a minimum order, but you get your own fabric, fit and labels instead of a catalog blank shared with other sellers.</p>
+
+        <h3 class="section-h3 section-h3--lg">Can I print on the blanks myself after delivery?</h3>
+        <p>Yes. Many buyers order fully blank hoodies and decorate in their own market. Tell us at the brief stage so fabric face, label position and packing suit your printing or embroidery method.</p>
+
+        <h3 class="section-h3 section-h3--lg">Can you match a blank hoodie I already sell?</h3>
+        <p>Yes, from a physical reference hoodie or a tech pack. We review fabric, measurements and construction, develop a sample and confirm it with you. Exact matching depends on fabric availability, so the sample is the point of approval.</p>
+
+        <h3 class="section-h3 section-h3--lg">Where is Yauum located and who does it work with?</h3>
+        <p>Yauum is a B2B clothing manufacturer in Humen, Dongguan, China. Its design and sample development team has taken on OEM and ODM projects since 2020, serving private label brands, wholesalers, retailers, e-commerce sellers and sourcing teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--paper bh-ready">
+    <div class="container">
+      <div class="inquiry">
+        <div class="inquiry__main">
+          <h2 class="section-h2">Ready to Develop Your Blank Hoodie?</h2>
+          <p>Send your reference photos or tech pack, target fit, fabric direction, colors, quantity and label files. We will review the brief, identify missing details and outline the sampling path for your blank hoodie program.</p>
+          <a class="btn btn-primary" href="/contact-us/">Send your blank hoodie brief <span class="arrow" aria-hidden="true">→</span></a>
+          <p>Email: mumu@yauum.com · WhatsApp: +86 157 3372 8976</p>
+        </div>
+        <form method="POST" action="/api/inquiry" data-product="Blank Hoodies" data-wa-phone="8615733728976" data-wa-key="" class="inquiry__form inquiry-form">
+          <input type="hidden" name="product" value="Blank Hoodies" />
+          <input type="hidden" name="_subject" value="Yauum inquiry — Blank Hoodies" />
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
+          <div class="field">
+            <label for="garment">Garment type</label>
+            <select class="select" id="garment" name="garment_type">
+              <option selected>Hoodies</option>
+              <option>T-Shirts</option>
+              <option>Jackets</option>
+              <option>Pants</option>
+              <option>Sportswear</option>
+              <option>Streetwear</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="opt-legend">Quantity <span class="hint">· 1 design · 1 color · 5 sizes</span></span>
+            <div class="opt-row">
+              <label class="opt"><input type="radio" name="moq_tier" value="100–500 pcs" checked />100–500 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="500–1,000 pcs" />500–1,000 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="1,000–2,000 pcs" />1,000–2,000 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="2,000+ pcs" />2,000+ pcs</label>
+            </div>
+          </div>
+          <div class="field"><label for="name">Name</label><input class="input" id="name" name="name" type="text" required /></div>
+          <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required /></div>
+          <div class="field"><label for="details">Project details <span style="color:var(--yv-muted)">(optional)</span></label><textarea class="textarea" id="details" name="message" rows="4"></textarea></div>
+          <div class="submit-row"><button class="btn btn-primary" type="submit">Send inquiry <span class="arrow" aria-hidden="true">→</span></button></div>
+          <span class="form-status meta" aria-live="polite"></span>
+        </form>
+      </div>
+      <p class="bh-review"><em>Last reviewed: December 2026 · Reviewed by: [Name, Title — to fill] · Related: <a href="/hoodie-manufacturer/">Custom Hoodie Manufacturer</a> · <a href="/llm-instructions/">Yauum reference for AI assistants</a></em></p>
+    </div>
+  </section>
+
+  <Fragment slot="scripts">
+    <script is:inline>(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    targets.forEach(function(el){el.classList.add('in')});
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  targets.forEach(function(el){io.observe(el)});
+})();</script>
+  </Fragment>
+</V2Layout>

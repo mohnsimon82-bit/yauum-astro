@@ -6,6 +6,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { blankHoodiesNoindex } from "./src/lib/indexing.mjs";
 
 /**
  * sitemap 的 lastmod。
@@ -191,7 +192,8 @@ export default defineConfig({
       // 刻意不收录——SEO 条目里同样带 noindex）。
       // /mens-hoodie-manufacturer/ 已于 2026-10-16 放开索引，正常收录。
       filter: (page) =>
-        !page.endsWith("/thank-you/"),
+        !page.endsWith("/thank-you/") &&
+        !(blankHoodiesNoindex && page.endsWith("/blank-hoodies-manufacturer/")),
       serialize(item) {
         const lastmod = lastmodFor(item.url);
         return lastmod ? { ...item, lastmod } : item;
