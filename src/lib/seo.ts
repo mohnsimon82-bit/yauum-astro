@@ -17,6 +17,7 @@
 
 import {
   blankHoodiesNoindex,
+  fleeceHoodiesNoindex,
   oversizedHoodiesNoindex,
   puffPrintHoodiesNoindex,
   zipUpHoodiesNoindex,
@@ -840,6 +841,135 @@ const RAW_SEO: Record<string, SeoData> = {
             acceptedAnswer: {
               "@type": "Answer",
               text: "Compare factories on the same measurements, fabric and construction, and judge the fit sample on a real body. Our guide to oversized hoodie manufacturer types in China covers vetting in detail.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  // Fleece hoodies: English-only and temporarily noindex. The three JSON-LD
+  // blocks are literal so the FAQ text stays identical to the visible FAQ.
+  // The GSM ranges on the page are a general industry guide, not a Yauum
+  // specification, and are deliberately not repeated in schema or meta.
+  "/fleece-hoodie-manufacturer/": {
+    title: "Fleece Hoodie Manufacturer: Custom Brushed Fleece | Yauum",
+    description:
+      "Custom fleece hoodies built to your spec: fleece weight, composition, anti-pilling finish, fit and labels. Sample-first, Dongguan. MOQ from 100 pcs.",
+    path: "/fleece-hoodie-manufacturer/",
+    ogType: "website",
+    ogImage: abs("/uploads/fleece-hoodie-manufacturer/hero-fleece-hoodie.webp"),
+    ogImageAlt: "Custom fleece hoodie turned to show the soft brushed fleece inside",
+    ogImageWidth: 1248,
+    ogImageHeight: 1248,
+    noindex: fleeceHoodiesNoindex,
+    robots: fleeceHoodiesNoindex ? "noindex, follow" : undefined,
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://yauum.com/fleece-hoodie-manufacturer/#breadcrumb",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://yauum.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hoodie Manufacturer",
+            item: "https://yauum.com/hoodie-manufacturer/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Fleece Hoodie Manufacturer",
+            item: "https://yauum.com/fleece-hoodie-manufacturer/",
+          },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://yauum.com/fleece-hoodie-manufacturer/#service",
+        name: "Custom Fleece Hoodie Manufacturing",
+        serviceType:
+          "Brushed fleece hoodie manufacturing and private label development",
+        provider: { "@id": "https://yauum.com/#organization" },
+        url: "https://yauum.com/fleece-hoodie-manufacturer/",
+        description:
+          "Custom hoodies in brushed-back fleece developed to the buyer's fleece weight, composition, finish and fit, with private label options and sample-first production in Dongguan, China. MOQ starts at 100 pieces.",
+        image:
+          "https://yauum.com/uploads/fleece-hoodie-manufacturer/hero-fleece-hoodie.webp",
+        inLanguage: "en",
+        audience: {
+          "@type": "BusinessAudience",
+          audienceType: "Streetwear labels, private label brands and sourcing teams",
+        },
+        areaServed: ["United States", "Europe", "Australia", "Middle East"],
+        isPartOf: { "@id": "https://yauum.com/#website" },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://yauum.com/fleece-hoodie-manufacturer/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is the MOQ for custom fleece hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The MOQ starts at 100 pieces. The confirmed minimum depends on the fleece, hoodie colors, finishes and the size split, and is stated after reviewing your brief.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the difference between fleece and French terry hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Both start from a looped-back knit. Fleece has the loops brushed into a soft pile for warmth; French terry leaves them unbrushed, so it is lighter and more breathable.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What GSM fleece is best for hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Midweight fleece suits most year-round hoodies, while heavyweight fleece suits premium and cold-season styles. The right weight depends on your market, season and fit, and is confirmed on the sample.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is polar fleece the same as hoodie fleece?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. Hoodie fleece is usually cotton or cotton-blend fabric brushed on the inside with a smooth outer face. Polar fleece is polyester brushed on both sides, lighter and quicker-drying, and used mainly for outdoor wear.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do you stop fleece hoodies from pilling?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Pilling is reduced by choosing suitable fiber and yarn, controlling the brushing level and using finishes where needed, then checking the washed sample. Clear care instructions also help after sale.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you make matching fleece hoodie and sweatpant sets?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Hoodies and sweatpants can be cut from the same fleece and color lot so the set matches in shade and hand, with sizes and fits confirmed on the samples.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I compare fleece hoodie manufacturers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Compare factories on the same fleece weight, composition and finish, and wash the samples before judging pilling and shrinkage. Our guide to fleece hoodie manufacturer types in China covers vetting in detail.",
             },
           },
         ],

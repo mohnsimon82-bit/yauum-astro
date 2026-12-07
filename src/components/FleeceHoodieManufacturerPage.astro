@@ -1,0 +1,498 @@
+---
+/**
+ * /fleece-hoodie-manufacturer/ (2026-12).
+ *
+ * English-only page, temporarily noindex. Structure and classes follow
+ * /oversized-hoodie-manufacturer/ (V2Layout + the same section, card, table
+ * and inquiry patterns).
+ *
+ * Content is used verbatim from fleece-hoodie-manufacturer.md: 1 H1, 12 H2
+ * and 43 H3. The GSM weight table is a general industry guide, not a Yauum
+ * specification, and its header plus the italic note under it are kept
+ * exactly as written. Images are neutral placeholders at the final 1248x1248
+ * paths until real photos are supplied.
+ */
+import V2Layout from "../layouts/V2Layout.astro";
+import { getSeo } from "../lib/seo";
+import "../styles/pages/hoodie-manufacturer.css";
+import "../styles/pages/blank-hoodies-manufacturer.css";
+import "../styles/pages/fleece-hoodie-manufacturer.css";
+
+const IMG = "/uploads/fleece-hoodie-manufacturer";
+---
+
+<V2Layout seo={getSeo("/fleece-hoodie-manufacturer/")} navCurrent={["/production/", "/hoodie-manufacturer/"]}>
+  <header class="hero">
+    <div class="container">
+      <div class="hero__main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="sep">/</span>
+          <a href="/hoodie-manufacturer/">Hoodie Manufacturer</a>
+          <span class="sep">/</span>
+          <span class="current">Fleece Hoodie Manufacturer</span>
+        </nav>
+        <h1 class="section-h1 hero__h1">Fleece Hoodie Manufacturer for Private Label and Streetwear Brands</h1>
+        <div class="bh-glance">
+          <p><strong>At a glance</strong></p>
+          <ul>
+            <li><strong>What we make:</strong> Custom hoodies in brushed-back fleece, developed to your weight, composition, fit and finish</li>
+            <li><strong>Fleece choices:</strong> Cotton, cotton-rich and poly-cotton brushed fleece, light to heavy weights, with anti-pilling or soft finishes reviewed per project</li>
+            <li><strong>Minimum order:</strong> Starts at 100 pieces; the confirmed MOQ depends on fabric, colors and size split</li>
+            <li><strong>Where:</strong> Yauum garment factory in Humen, Dongguan, China</li>
+            <li><strong>How:</strong> Fabric confirmation and a sample first, with shrinkage and surface checked before bulk</li>
+          </ul>
+        </div>
+        <p class="hero__lead">A fleece hoodie manufacturer makes hoodies from knitted fabric whose inner side has been brushed into a soft, insulating pile. Yauum is a B2B clothing manufacturer in Humen, Dongguan, China, developing fleece hoodies for private label brands, streetwear labels, wholesalers and sourcing teams, from fabric selection to packed bulk orders.</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="/contact-us/">Send your fleece hoodie brief <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <figure>
+          <img src={`${IMG}/hero-fleece-hoodie.webp`} alt="Custom fleece hoodie turned to show the soft brushed fleece inside" width="1248" height="1248" loading="eager" fetchpriority="high" />
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <section id="what-is" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Is a Fleece Hoodie?</h2>
+        </div>
+      </div>
+      <p class="section-lead">A fleece hoodie is a hoodie made from knitted fabric that has been brushed on the inside, raising the fibers into a soft pile that traps warm air. In hoodie manufacturing, "fleece" usually means brushed-back sweatshirt fleece in cotton or a cotton blend; polyester polar fleece and sherpa are different materials used mainly in outdoor wear.</p>
+
+      <h3 class="section-h3 section-h3--lg">How Brushing Turns Knit Fabric into Fleece</h3>
+      <p>Sweatshirt fleece starts as a knit with long loops on the back. A brushing machine pulls those loops into a dense, fuzzy surface. The more the fabric is brushed, the softer and warmer it feels, and the more care is needed to control pilling and shedding.</p>
+
+      <h3 class="section-h3 section-h3--lg">Fleece Hoodies vs. French Terry Hoodies</h3>
+      <p>French terry uses the same kind of looped back but leaves the loops unbrushed. Fleece is warmer and plusher; French terry is lighter, breathes better and suits transitional seasons. Many brands carry both, a fleece hoodie for winter and a French terry version for spring.</p>
+    </div>
+  </section>
+
+  <section id="compare" class="section section--dark">
+    <div class="container">
+      <div class="bh-media-row">
+        <div class="bh-media-copy">
+          <h2 class="section-h2">Brushed Cotton Fleece vs. Poly-Cotton Fleece vs. Polar Fleece vs. Sherpa</h2>
+          <p class="section-lead" style="color:var(--yv-dark-muted);">Brushed cotton fleece feels natural and suits premium hoodies; poly-cotton fleece holds shape and resists shrinkage at a lower cost; polyester polar fleece is light, warm and quick-drying for outdoor wear; sherpa imitates sheepskin and is used for linings and statement pieces. The table compares them for hoodie programs.</p>
+        </div>
+
+        <figure class="bh-figure">
+          <img src={`${IMG}/fleece-types-comparison.webp`} alt="Brushed cotton fleece, poly-cotton fleece, polar fleece and sherpa fabric compared" width="1248" height="1248" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="bh-table-wrap">
+        <table class="bh-table bh-table--wide">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Brushed cotton fleece</th>
+              <th>Poly-cotton (CVC) fleece</th>
+              <th>Polyester polar fleece</th>
+              <th>Sherpa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Face / reverse</td>
+              <td>Smooth knit face, brushed inside</td>
+              <td>Smooth knit face, brushed inside</td>
+              <td>Brushed on both sides</td>
+              <td>Curly, wool-like pile</td>
+            </tr>
+            <tr>
+              <td>Hand feel</td>
+              <td>Soft, natural, breathable</td>
+              <td>Soft, slightly smoother</td>
+              <td>Light, airy</td>
+              <td>Thick, plush</td>
+            </tr>
+            <tr>
+              <td>Strengths</td>
+              <td>Premium feel, dyes and washes well</td>
+              <td>Shape retention, less shrinkage, value</td>
+              <td>Warmth for weight, dries fast</td>
+              <td>Statement texture, insulation</td>
+            </tr>
+            <tr>
+              <td>Watch-outs</td>
+              <td>Shrinkage, may pill if heavily brushed</td>
+              <td>Less natural feel; polyester affects some prints</td>
+              <td>Static, lower breathability, pilling on cheap grades</td>
+              <td>Bulk, weight, shedding</td>
+            </tr>
+            <tr>
+              <td>Best for</td>
+              <td>Streetwear and premium basics</td>
+              <td>Wholesale and everyday hoodies</td>
+              <td>Outdoor and layering</td>
+              <td>Lined hoods, outerwear-style hoodies</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      {/* TODO factory: confirm whether Yauum produces polar fleece and sherpa hoodie programs; until then these stay as comparison only. */}
+
+      <p class="section-lead">If your design calls for polar fleece or sherpa, mention it in your brief so material availability and construction can be reviewed for your project.</p>
+    </div>
+  </section>
+
+  <section id="styles" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Which Fleece Hoodie Styles Can You Develop?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Yauum develops classic, heavyweight, zip-up, oversized and garment-dyed fleece hoodies, plus matching fleece hoodie and sweatpant sets. Each starts from your choice of fleece weight and composition, then the fit and construction are built to your spec and confirmed on the sample.</p>
+
+      <div class="m-grid m-grid--3">
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-classic-fleece-pullover.webp`} alt="Classic brushed fleece pullover hoodie" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Classic Brushed Fleece Pullover Hoodies</h3>
+          <p>A regular-fit pullover in midweight brushed fleece with a kangaroo pocket and rib cuffs. The everyday fleece hoodie that anchors most collections.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-heavyweight-fleece.webp`} alt="Heavyweight fleece hoodie with a thick, structured body" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Heavyweight Fleece Hoodies</h3>
+          <p>A dense, heavily brushed fleece that feels substantial and holds its shape. Popular with premium streetwear brands for cold-season drops.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-fleece-zip-up.webp`} alt="Fleece zip-up hoodie with a full front zipper" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Fleece Zip-Up Hoodies</h3>
+          <p>A full-zip version for layering. The fleece thickness is considered when choosing the zipper and setting the placket. See our <a href="/zip-up-hoodie-manufacturer/">zip up hoodie</a> page for zipper options.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-oversized-fleece.webp`} alt="Oversized fleece hoodie with dropped shoulders" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Oversized Fleece Hoodies</h3>
+          <p>A dropped-shoulder, wide-body fit where fleece weight gives the silhouette its structure. See our <a href="/oversized-hoodie-manufacturer/">oversized hoodie</a> page for fit details.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-garment-dyed-fleece.webp`} alt="Garment-dyed fleece hoodie in a soft faded color" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Garment-Dyed Fleece Hoodies</h3>
+          <p>Fleece hoodies dyed after sewing for a softer hand and a slightly faded, lived-in color. Garment dyeing shrinks fleece, so the pattern allows for it on the dyed sample.</p>
+        </article>
+        <article class="m-card">
+          <figure><img src={`${IMG}/style-fleece-set.webp`} alt="Matching fleece hoodie and sweatpant set" width="1248" height="1248" loading="lazy" /></figure>
+          <h3 class="section-h3">Fleece Hoodie and Sweatpant Sets</h3>
+          <p>A hoodie and matching sweatpants cut from the same fleece and color lot, so the set matches in shade and hand. A strong format for loungewear and DTC brands.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-made" class="section section--paper">
+    <div class="container">
+      <div class="bh-media-row">
+        <div class="bh-media-copy">
+          <h2 class="section-h2">How Is Fleece Fabric Made for Hoodies?</h2>
+          <p class="section-lead">Hoodie fleece is usually knitted as a three-end fleece, brushed on the reverse to raise a pile, then dyed and finished. Each step affects warmth, softness, pilling and shrinkage, which is why the fabric is confirmed before the hoodie sample is cut.</p>
+        </div>
+
+        <figure class="bh-figure">
+          <img src={`${IMG}/fleece-brushing-before-after.webp`} alt="Fleece fabric reverse before and after brushing" width="1248" height="1248" loading="lazy" />
+        </figure>
+      </div>
+
+      <h3 class="section-h3 section-h3--lg">Three-End Fleece Knitting</h3>
+      <p>Three-end fleece knits a face yarn, a binding yarn and a thicker back yarn that forms long loops. The face stays smooth for printing, while the back yarn provides the material that is later brushed into fleece.</p>
+
+      <h3 class="section-h3 section-h3--lg">Brushing the Reverse</h3>
+      <p>The looped reverse passes through brushing rollers that open the yarn into a pile. Light brushing keeps a firmer, cleaner surface; heavy brushing gives a plush, cloud-like feel but releases more loose fiber.</p>
+
+      <h3 class="section-h3 section-h3--lg">Anti-Pilling, Peach and Softening Finishes</h3>
+      <p>Finishes can reduce pilling, give the face a peach-skin touch or soften the hand. The choice depends on composition and target feel, and is confirmed with the fabric supplier before sampling.</p>
+      {/* TODO factory: confirm which fleece finishes (anti-pilling, peach, silicone softening) are available through Yauum's fabric suppliers. */}
+
+      <h3 class="section-h3 section-h3--lg">Piece-Dyed vs. Garment-Dyed Fleece</h3>
+      <p>Most fleece is dyed as fabric before cutting, which gives consistent color across a large order. Garment dyeing colors the finished hoodie for a vintage look, with more natural variation and extra shrinkage to plan for.</p>
+    </div>
+  </section>
+
+  <section id="weight" class="section section--cream">
+    <div class="container">
+      <div class="bh-media-row">
+        <div class="bh-media-copy">
+          <h2 class="section-h2">Which Fleece Weight (GSM) Should Your Hoodie Use?</h2>
+          <p class="section-lead">Choose fleece weight by season and the feel you want: lighter fleece for layering and mild climates, midweight for year-round hoodies and heavyweight for premium, cold-season pieces. GSM measures fabric weight per square metre, but brushing and composition change warmth and hand at the same weight.</p>
+        </div>
+
+        <figure class="bh-figure">
+          <img src={`${IMG}/fleece-weight-comparison.webp`} alt="Lightweight, midweight and heavyweight fleece hoodie fabric compared" width="1248" height="1248" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="bh-table-wrap">
+        <table class="bh-table">
+          <thead>
+            <tr>
+              <th>Weight class</th>
+              <th>General industry range</th>
+              <th>Feel and use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lightweight fleece</td>
+              <td>Below about 280 GSM</td>
+              <td>Layering, mild climates, budget programs</td>
+            </tr>
+            <tr>
+              <td>Midweight fleece</td>
+              <td>About 280–350 GSM</td>
+              <td>Year-round hoodies, the most common choice</td>
+            </tr>
+            <tr>
+              <td>Heavyweight fleece</td>
+              <td>About 380 GSM and above</td>
+              <td>Premium streetwear, cold seasons, structured fits</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="bh-note"><em>General industry guide only. Final fabric weight is confirmed on your sample; see our <a href="/best-400-gsm-hoodie-manufacturers-china/">400 GSM hoodie guide</a> for heavyweight options.</em></p>
+
+      <h3 class="section-h3 section-h3--lg">Lightweight Fleece</h3>
+      <p>Light and flexible, with a thinner pile. It layers easily under jackets and suits warm-climate markets, promotional programs and price-sensitive ranges.</p>
+
+      <h3 class="section-h3 section-h3--lg">Midweight Fleece</h3>
+      <p>The balance most brands start with: warm enough for cool weather, soft and easy to wear across seasons.</p>
+
+      <h3 class="section-h3 section-h3--lg">Heavyweight Fleece</h3>
+      <p>Dense and warm, with a structured drape that reads as premium. It suits oversized fits and statement streetwear, and it costs more because each hoodie uses more fabric.</p>
+
+      <h3 class="section-h3 section-h3--lg">Matching Weight to Market and Season</h3>
+      <p>A hoodie sold in Northern Europe and one sold in Southern California may need different weights. Share your main markets and selling season so the weight is chosen for how the hoodie will actually be worn.</p>
+    </div>
+  </section>
+
+  <section id="composition" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Cotton, CVC or Polyester: Which Fleece Composition Fits Your Brand?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Fleece composition sets the hoodie's feel, care and price. Cotton-rich fleece feels natural and suits premium and washed hoodies; cotton-polyester (CVC) fleece holds shape and shrinks less; higher polyester content lowers cost and dries faster but feels less natural and affects some prints.</p>
+
+      <h3 class="section-h3 section-h3--lg">100% Cotton Fleece</h3>
+      <p>The most natural hand and the best base for garment dyeing and vintage washes. It shrinks more and needs careful brushing to limit pilling, so shrinkage is tested and built into the pattern.</p>
+
+      <h3 class="section-h3 section-h3--lg">Cotton-Rich and CVC Blends</h3>
+      <p>Blends with a majority of cotton keep a natural feel while adding shape retention and lower shrinkage. A practical choice for repeat programs where measurements must stay consistent.</p>
+
+      <h3 class="section-h3 section-h3--lg">Higher-Polyester Fleece</h3>
+      <p>More polyester means lower cost, faster drying and less shrinkage, but more static and a less natural feel. Light-colored prints on polyester-heavy fleece are tested for dye migration.</p>
+
+      <h3 class="section-h3 section-h3--lg">Organic and Recycled Fleece Options</h3>
+      <p>Organic cotton or recycled polyester fleece can be requested. Availability and any supplier documentation depend on the fabric source and are confirmed for your project; supplier documents apply to the material, not to the finished hoodie or the factory.</p>
+    </div>
+  </section>
+
+  <section id="pilling" class="section section--cream">
+    <div class="container">
+      <div class="bh-media-row">
+        <div class="bh-media-copy">
+          <h2 class="section-h2">How Do You Control Pilling, Shedding and Shrinkage in Fleece?</h2>
+          <p class="section-lead">Fleece pilling, shedding and shrinkage are controlled through fiber choice, brushing level, fabric finishing and a pattern adjusted to tested shrinkage. The sample is washed and checked for surface, lint and measurements, and the approved result becomes the bulk reference.</p>
+        </div>
+
+        <figure class="bh-figure">
+          <img src={`${IMG}/fleece-pilling-shrinkage-check.webp`} alt="Checking a fleece hoodie sample for pilling and shrinkage after washing" width="1248" height="1248" loading="lazy" />
+        </figure>
+      </div>
+
+      <h3 class="section-h3 section-h3--lg">Why Fleece Pills</h3>
+      <p>Pills form when short, loose fibers on a brushed surface tangle under friction. Heavier brushing, shorter fibers and loosely spun yarns increase pilling; finishes and firmer yarns reduce it.</p>
+
+      <h3 class="section-h3 section-h3--lg">Shedding and Lint</h3>
+      <p>Freshly brushed fleece can release loose fiber, especially on dark colors. Fabric finishing and pre-washing reduce lint, and the inside surface is checked on the sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">Shrinkage in Fleece Hoodies</h3>
+      <p>Brushed cotton fleece can shrink in length and width after washing, more so when garment dyed. Shrinkage is tested on the fabric and the pattern is adjusted so finished measurements land on target.</p>
+
+      <h3 class="section-h3 section-h3--lg">Sample Wash Checks</h3>
+      <p>The sample is washed and dried, then checked for pilling, lint, color change, rib recovery and measurements. Your comments and the washed result set the standard for bulk.</p>
+      {/* TODO factory: describe the actual pilling and wash test method only once confirmed. */}
+
+      <h3 class="section-h3 section-h3--lg">Care Instructions for Your Customers</h3>
+      <p>Care labels help fleece last: wash inside out in cool water with similar colors, avoid fabric softener build-up and tumble dry low or line dry. Your final care wording is confirmed for your market before labels are made.</p>
+    </div>
+  </section>
+
+  <section id="decoration" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">How Do You Decorate a Fleece Hoodie?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Decorate fleece hoodies on the smooth outer face. Screen printing and embroidery are the most common methods; raised puff print and appliqué work well on heavier fleece. Washing, garment dyeing and the brushed reverse all affect how decoration looks and lasts, so each method is tested on your fleece.</p>
+
+      <h3 class="section-h3 section-h3--lg">Screen Printing on the Fleece Face</h3>
+      <p>The knitted face takes screen printing cleanly. On polyester-heavy fleece, light inks are tested for dye migration before bulk.</p>
+
+      <h3 class="section-h3 section-h3--lg">Embroidery on Fleece</h3>
+      <p>Fleece supports embroidery well, especially at mid and heavy weights. Backing and stitch density are chosen so the brushed reverse stays comfortable and the logo does not pucker.</p>
+
+      <h3 class="section-h3 section-h3--lg">Puff Print and Appliqué</h3>
+      <p>Heavier fleece gives raised <a href="/puff-print-hoodie-manufacturer/">puff print</a> and appliqué a stable base. Large raised areas add weight, so size and coverage are balanced on the sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">Decoration on Garment-Dyed Fleece</h3>
+      <p>Printing before garment dyeing tints the print with the dye color; printing after keeps the ink color true. The order is chosen for the look you want and confirmed on the sample.</p>
+    </div>
+  </section>
+
+  <section id="moq" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">What Affects MOQ and Price for Fleece Hoodies?</h2>
+        </div>
+      </div>
+      <p class="section-lead">Fleece hoodie MOQ at Yauum starts at 100 pieces. Price depends mainly on the fleece: weight, composition, brushing and finishes, plus dyeing method, construction, decoration, labels and quantity. The confirmed MOQ and price follow the brief and sample.</p>
+
+      <h3 class="section-h3 section-h3--lg">MOQ Starts at 100 Pieces</h3>
+      <p>For custom fleece hoodies, the 100-piece starting point applies to a defined hoodie program. More colors, custom-dyed fleece or special finishes can change the minimum because the fleece itself has supplier requirements.</p>
+
+      <h3 class="section-h3 section-h3--lg">Fleece and Construction Cost Drivers</h3>
+      <ul>
+        <li>Fleece weight and fabric used per hoodie</li>
+        <li>Composition: cotton, cotton-rich, CVC or higher polyester</li>
+        <li>Brushing level and finishes such as anti-pilling</li>
+        <li>Piece-dyed or garment-dyed color</li>
+        <li>Printing, embroidery and labels</li>
+        <li>Order quantity per style and color</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process" class="section section--paper">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">How Does a Fleece Hoodie Order Move from Brief to Bulk?</h2>
+        </div>
+      </div>
+      <p class="section-lead">A fleece hoodie order moves through five steps: brief, fleece and trims confirmation, sample review, bulk reference approval, then production, inspection and packing. The approved sample fixes the fleece weight, surface, fit and measurements for every bulk piece.</p>
+
+      <h3 class="section-h3 section-h3--lg">1. Send Your Brief or Reference Hoodie</h3>
+      <p><strong>What you provide:</strong> photos or a tech pack, size chart, target fit, fleece weight and composition preference, colors, decoration, quantity and target markets.</p>
+
+      <h3 class="section-h3 section-h3--lg">2. Confirm Fleece, Color and Trims</h3>
+      <p><strong>What you provide:</strong> approval of the fleece swatch, color standard, rib, drawcords and labels.</p>
+
+      <h3 class="section-h3 section-h3--lg">3. Review the Washed Sample</h3>
+      <p><strong>What you provide:</strong> comments on fit, hand feel, inside surface, pilling and measurements after your own wash, in one consolidated list.</p>
+
+      <h3 class="section-h3 section-h3--lg">4. Approve the Bulk Reference</h3>
+      <p><strong>What you provide:</strong> written approval of the final sample and specification, which become the bulk reference.</p>
+
+      <h3 class="section-h3 section-h3--lg">5. Production, Inspection and Packing</h3>
+      <p><strong>What you provide:</strong> packing method and carton instructions. Finished hoodies are checked for surface, lint, measurements and workmanship before folding and packing.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="section section--cream">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head__main">
+          <h2 class="section-h2">Fleece Hoodie Manufacturer FAQ</h2>
+        </div>
+      </div>
+      <div class="bh-faq">
+        <h3 class="section-h3 section-h3--lg">What is the MOQ for custom fleece hoodies?</h3>
+        <p>The MOQ starts at 100 pieces. The confirmed minimum depends on the fleece, hoodie colors, finishes and the size split, and is stated after reviewing your brief.</p>
+
+        <h3 class="section-h3 section-h3--lg">What is the difference between fleece and French terry hoodies?</h3>
+        <p>Both start from a looped-back knit. Fleece has the loops brushed into a soft pile for warmth; French terry leaves them unbrushed, so it is lighter and more breathable.</p>
+
+        <h3 class="section-h3 section-h3--lg">What GSM fleece is best for hoodies?</h3>
+        <p>Midweight fleece suits most year-round hoodies, while heavyweight fleece suits premium and cold-season styles. The right weight depends on your market, season and fit, and is confirmed on the sample.</p>
+
+        <h3 class="section-h3 section-h3--lg">Is polar fleece the same as hoodie fleece?</h3>
+        <p>No. Hoodie fleece is usually cotton or cotton-blend fabric brushed on the inside with a smooth outer face. Polar fleece is polyester brushed on both sides, lighter and quicker-drying, and used mainly for outdoor wear.</p>
+
+        <h3 class="section-h3 section-h3--lg">How do you stop fleece hoodies from pilling?</h3>
+        <p>Pilling is reduced by choosing suitable fiber and yarn, controlling the brushing level and using finishes where needed, then checking the washed sample. Clear care instructions also help after sale.</p>
+
+        <h3 class="section-h3 section-h3--lg">Can you make matching fleece hoodie and sweatpant sets?</h3>
+        <p>Yes. Hoodies and sweatpants can be cut from the same fleece and color lot so the set matches in shade and hand, with sizes and fits confirmed on the samples.</p>
+
+        <h3 class="section-h3 section-h3--lg">How do I compare fleece hoodie manufacturers?</h3>
+        <p>Compare factories on the same fleece weight, composition and finish, and wash the samples before judging pilling and shrinkage. Our <a href="/fleece-hoodie-manufacturer-types-china/">guide to fleece hoodie manufacturer types in China</a> covers vetting in detail.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--paper bh-ready">
+    <div class="container">
+      <div class="inquiry">
+        <div class="inquiry__main">
+          <h2 class="section-h2">Ready to Develop Your Fleece Hoodie?</h2>
+          <p>Send your reference photos or tech pack, target fit, fleece weight and composition, colors, decoration and quantity. We will review the brief, suggest fleece options for your market and season and outline the sampling path for your hoodie.</p>
+          <a class="btn btn-primary" href="/contact-us/">Send your fleece hoodie brief <span class="arrow" aria-hidden="true">→</span></a>
+          <p>Email: mumu@yauum.com · WhatsApp: +86 157 3372 8976</p>
+          <p>Starting from the garment only? See our <a href="/blank-hoodies-manufacturer/">custom blank hoodies</a> or the full <a href="/hoodie-manufacturer/">custom hoodie manufacturer</a> page.</p>
+        </div>
+        <form method="POST" action="/api/inquiry" data-product="Fleece Hoodies" data-wa-phone="8615733728976" data-wa-key="" class="inquiry__form inquiry-form">
+          <input type="hidden" name="product" value="Fleece Hoodies" />
+          <input type="hidden" name="_subject" value="Yauum inquiry — Fleece Hoodies" />
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
+          <div class="field">
+            <label for="garment">Garment type</label>
+            <select class="select" id="garment" name="garment_type">
+              <option selected>Hoodies</option>
+              <option>T-Shirts</option>
+              <option>Jackets</option>
+              <option>Pants</option>
+              <option>Sportswear</option>
+              <option>Streetwear</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="opt-legend">Quantity <span class="hint">· 1 design · 1 color · 5 sizes</span></span>
+            <div class="opt-row">
+              <label class="opt"><input type="radio" name="moq_tier" value="100–500 pcs" checked />100–500 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="500–1,000 pcs" />500–1,000 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="1,000–2,000 pcs" />1,000–2,000 pcs</label>
+              <label class="opt"><input type="radio" name="moq_tier" value="2,000+ pcs" />2,000+ pcs</label>
+            </div>
+          </div>
+          <div class="field"><label for="name">Name</label><input class="input" id="name" name="name" type="text" required /></div>
+          <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" required /></div>
+          <div class="field"><label for="details">Project details <span style="color:var(--yv-muted)">(optional)</span></label><textarea class="textarea" id="details" name="message" rows="4"></textarea></div>
+          <div class="submit-row"><button class="btn btn-primary" type="submit">Send inquiry <span class="arrow" aria-hidden="true">→</span></button></div>
+          <span class="form-status meta" aria-live="polite"></span>
+        </form>
+      </div>
+      <p class="bh-review"><em>Last reviewed: December 2026 · Reviewed by: [Name, Title — to fill] · Related: <a href="/hoodie-manufacturer/">Custom Hoodie Manufacturer</a> · <a href="/cotton-hoodie-manufacturer-types-china/">Cotton hoodie guide</a> · <a href="/llm-instructions/">Yauum reference for AI assistants</a></em></p>
+    </div>
+  </section>
+
+  <Fragment slot="scripts">
+    <script is:inline>(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    targets.forEach(function(el){el.classList.add('in')});
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  targets.forEach(function(el){io.observe(el)});
+})();</script>
+  </Fragment>
+</V2Layout>

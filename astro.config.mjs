@@ -8,6 +8,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   blankHoodiesNoindex,
+  fleeceHoodiesNoindex,
   oversizedHoodiesNoindex,
   puffPrintHoodiesNoindex,
   zipUpHoodiesNoindex,
@@ -201,7 +202,8 @@ export default defineConfig({
         !(blankHoodiesNoindex && page.endsWith("/blank-hoodies-manufacturer/")) &&
         !(puffPrintHoodiesNoindex && page.endsWith("/puff-print-hoodie-manufacturer/")) &&
         !(zipUpHoodiesNoindex && page.endsWith("/zip-up-hoodie-manufacturer/")) &&
-        !(oversizedHoodiesNoindex && page.endsWith("/oversized-hoodie-manufacturer/")),
+        !(oversizedHoodiesNoindex && page.endsWith("/oversized-hoodie-manufacturer/")) &&
+        !(fleeceHoodiesNoindex && page.endsWith("/fleece-hoodie-manufacturer/")),
       serialize(item) {
         const lastmod = lastmodFor(item.url);
         return lastmod ? { ...item, lastmod } : item;

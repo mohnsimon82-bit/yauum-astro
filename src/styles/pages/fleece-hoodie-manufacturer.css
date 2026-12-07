@@ -1,0 +1,67 @@
+/* Page-specific additions for /fleece-hoodie-manufacturer/.
+   Layout, hero, sections, grids, forms and buttons come from
+   hoodie-manufacturer.css; tables, checklists and FAQ spacing come from
+   blank-hoodies-manufacturer.css. This file only adds the wider fleece type
+   table, the image-beside-copy rows and the industry-guide note. */
+
+/* The fleece type comparison table has five data columns; keep it readable
+   and let the shared .bh-table-wrap scroll it on narrow screens. */
+.bh-table--wide {
+  min-width: 980px;
+}
+
+/* Content images sit beside the heading and intro paragraph, with the copy
+   block centered against the figure. The six style cards keep their own grid. */
+.bh-media-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+  margin: 8px 0 32px;
+}
+
+.bh-media-copy {
+  min-width: 0;
+}
+
+.bh-media-row .section-h2 {
+  margin: 0 0 20px;
+}
+
+.bh-media-row .section-lead {
+  margin: 0;
+}
+
+.bh-media-row .bh-figure {
+  max-width: none;
+  margin: 0;
+}
+
+/* Note under the GSM table. The text itself is a general industry guide, not
+   a Yauum specification, so it is kept visually secondary to the table. */
+.bh-note {
+  margin: 12px 0 28px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--yv-muted);
+}
+
+.bh-note a {
+  color: var(--yv-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .bh-media-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bh-table--wide {
+    min-width: 920px;
+  }
+}

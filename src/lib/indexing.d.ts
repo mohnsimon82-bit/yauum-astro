@@ -6,3 +6,5 @@ export declare const PUFF_PRINT_HOODIES_INDEXING_ENABLED: boolean;
 export declare const puffPrintHoodiesNoindex: boolean;
 export declare const OVERSIZED_HOODIES_INDEXING_ENABLED: boolean;
 export declare const oversizedHoodiesNoindex: boolean;
+export declare const FLEECE_HOODIES_INDEXING_ENABLED: boolean;
+export declare const fleeceHoodiesNoindex: boolean;

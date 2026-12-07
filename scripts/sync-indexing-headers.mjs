@@ -12,6 +12,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   blankHoodiesNoindex,
+  fleeceHoodiesNoindex,
   oversizedHoodiesNoindex,
   puffPrintHoodiesNoindex,
   zipUpHoodiesNoindex,
@@ -40,6 +41,11 @@ const TARGETS = [
     path: "/oversized-hoodie-manufacturer",
     marker: "oversized-hoodie-manufacturer",
     noindex: oversizedHoodiesNoindex,
+  },
+  {
+    path: "/fleece-hoodie-manufacturer",
+    marker: "fleece-hoodie-manufacturer",
+    noindex: fleeceHoodiesNoindex,
   },
 ];
 
