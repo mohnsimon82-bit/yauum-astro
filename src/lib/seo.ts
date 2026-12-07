@@ -15,7 +15,7 @@
 //   - 邮箱 mumu@yauum.com、电话/WhatsApp +8615733728976：全站联系方式
 //   - 不写认证、产能、MOQ 数值、交期、客户案例、社媒账号（未确认/未搭建）。
 
-import { blankHoodiesNoindex } from "./indexing.mjs";
+import { blankHoodiesNoindex, zipUpHoodiesNoindex } from "./indexing.mjs";
 
 export const SITE = {
   origin: "https://yauum.com",
@@ -458,6 +458,132 @@ const RAW_SEO: Record<string, SeoData> = {
             acceptedAnswer: {
               "@type": "Answer",
               text: "Yauum is a B2B clothing manufacturer in Humen, Dongguan, China. Its design and sample development team has taken on OEM and ODM projects since 2020, serving private label brands, wholesalers, retailers, e-commerce sellers and sourcing teams.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  // Zip up hoodies: English-only and temporarily noindex. The three JSON-LD
+  // blocks are literal so the FAQ text stays identical to the visible FAQ.
+  "/zip-up-hoodie-manufacturer/": {
+    title: "Zip Up Hoodie Manufacturer: Custom Full-Zip Hoodies | Yauum",
+    description:
+      "Custom zip up hoodies for private label brands: zipper, puller, fabric and fit built to your spec. Sample-first production in Dongguan. MOQ from 100 pcs.",
+    path: "/zip-up-hoodie-manufacturer/",
+    ogType: "website",
+    ogImage: abs("/uploads/zip-up-hoodie-manufacturer/hero-zip-up-hoodie.webp"),
+    ogImageAlt: "Custom full-zip hoodie with a metal zipper and split front pockets",
+    ogImageWidth: 1248,
+    ogImageHeight: 1248,
+    noindex: zipUpHoodiesNoindex,
+    robots: zipUpHoodiesNoindex ? "noindex, follow" : undefined,
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://yauum.com/zip-up-hoodie-manufacturer/#breadcrumb",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://yauum.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hoodie Manufacturer",
+            item: "https://yauum.com/hoodie-manufacturer/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Zip Up Hoodie Manufacturer",
+            item: "https://yauum.com/zip-up-hoodie-manufacturer/",
+          },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://yauum.com/zip-up-hoodie-manufacturer/#service",
+        name: "Custom Zip Up Hoodie Manufacturing",
+        serviceType: "Zip up hoodie manufacturing and private label development",
+        provider: { "@id": "https://yauum.com/#organization" },
+        url: "https://yauum.com/zip-up-hoodie-manufacturer/",
+        description:
+          "Custom full-zip, two-way and half-zip hoodies developed to the buyer's fabric, fit and zipper specification, with private label options and sample-first production in Dongguan, China. MOQ starts at 100 pieces.",
+        image:
+          "https://yauum.com/uploads/zip-up-hoodie-manufacturer/hero-zip-up-hoodie.webp",
+        inLanguage: "en",
+        audience: {
+          "@type": "BusinessAudience",
+          audienceType: "Streetwear labels, private label brands and sourcing teams",
+        },
+        areaServed: ["United States", "Europe", "Australia", "Middle East"],
+        isPartOf: { "@id": "https://yauum.com/#website" },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://yauum.com/zip-up-hoodie-manufacturer/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is the MOQ for custom zip up hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The MOQ starts at 100 pieces. The confirmed minimum depends on fabric, hoodie colors, zipper components such as custom pullers or dyed tape, and the size split, and is stated after reviewing your brief.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can I choose the zipper brand, type and color?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Metal, coil and molded zippers in one-way or two-way versions can be specified, with tape color matched to the hoodie. If you nominate a zipper brand, availability and cost are confirmed in the quote.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you put my logo on the zipper puller?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Custom metal or rubber pullers with your logo can be developed. They have their own minimums and tooling, which are quoted together with the hoodie.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Why does the front of a zip up hoodie sometimes look wavy?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A wavy front usually comes from fabric that stretches or shrinks differently from the zipper tape, or a zipper that is too long or heavy for the body. Stable fabric, correct zipper length and stabilizing tape keep it flat.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you print across the zipper on a zip up hoodie?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A graphic can span both front panels, but it is printed on each side separately and must align when zipped. Many brands use a left-chest logo on the front and place the main graphic on the back.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you make half-zip and quarter-zip hoodies too?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Half-zip and quarter-zip hoodies use a short neck placket and are developed the same way, with placket length, collar height and zipper size confirmed on the sample.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I compare zip up hoodie manufacturers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Compare factories on the same spec: fabric and weight, zipper type and size, pockets and decoration. Check the sample for a flat front and smooth zipper. Our guide to zip up hoodie manufacturers in China covers vetting in detail.",
             },
           },
         ],
