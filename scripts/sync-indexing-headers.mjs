@@ -10,7 +10,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { blankHoodiesNoindex, zipUpHoodiesNoindex } from "../src/lib/indexing.mjs";
+import {
+  blankHoodiesNoindex,
+  puffPrintHoodiesNoindex,
+  zipUpHoodiesNoindex,
+} from "../src/lib/indexing.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "dist/_headers");
@@ -20,6 +24,11 @@ const TARGETS = [
     path: "/blank-hoodies-manufacturer",
     marker: "blank-hoodies-manufacturer",
     noindex: blankHoodiesNoindex,
+  },
+  {
+    path: "/puff-print-hoodie-manufacturer",
+    marker: "puff-print-hoodie-manufacturer",
+    noindex: puffPrintHoodiesNoindex,
   },
   {
     path: "/zip-up-hoodie-manufacturer",

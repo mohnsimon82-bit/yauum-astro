@@ -15,7 +15,11 @@
 //   - 邮箱 mumu@yauum.com、电话/WhatsApp +8615733728976：全站联系方式
 //   - 不写认证、产能、MOQ 数值、交期、客户案例、社媒账号（未确认/未搭建）。
 
-import { blankHoodiesNoindex, zipUpHoodiesNoindex } from "./indexing.mjs";
+import {
+  blankHoodiesNoindex,
+  puffPrintHoodiesNoindex,
+  zipUpHoodiesNoindex,
+} from "./indexing.mjs";
 
 export const SITE = {
   origin: "https://yauum.com",
@@ -584,6 +588,130 @@ const RAW_SEO: Record<string, SeoData> = {
             acceptedAnswer: {
               "@type": "Answer",
               text: "Compare factories on the same spec: fabric and weight, zipper type and size, pockets and decoration. Check the sample for a flat front and smooth zipper. Our guide to zip up hoodie manufacturers in China covers vetting in detail.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  "/puff-print-hoodie-manufacturer/": {
+    title: "Puff Print Hoodie Manufacturer: Custom 3D Puff Hoodies | Yauum",
+    description:
+      "Custom puff print hoodies for private label brands: raised graphics tested on your fabric, artwork review and sample-first production. MOQ from 100 pcs.",
+    path: "/puff-print-hoodie-manufacturer/",
+    ogType: "website",
+    ogImage: abs("/uploads/puff-print-hoodie-manufacturer/hero-puff-print-hoodie.webp"),
+    ogImageAlt: "Black hoodie with a raised white puff print graphic shown in side light",
+    ogImageWidth: 1248,
+    ogImageHeight: 1248,
+    noindex: puffPrintHoodiesNoindex,
+    robots: puffPrintHoodiesNoindex ? "noindex, follow" : undefined,
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://yauum.com/puff-print-hoodie-manufacturer/#breadcrumb",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://yauum.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hoodie Manufacturer",
+            item: "https://yauum.com/hoodie-manufacturer/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Puff Print Hoodie Manufacturer",
+            item: "https://yauum.com/puff-print-hoodie-manufacturer/",
+          },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://yauum.com/puff-print-hoodie-manufacturer/#service",
+        name: "Custom Puff Print Hoodie Manufacturing",
+        serviceType: "Puff print hoodie manufacturing and private label development",
+        provider: { "@id": "https://yauum.com/#organization" },
+        url: "https://yauum.com/puff-print-hoodie-manufacturer/",
+        description:
+          "Custom hoodies with raised puff print graphics, developed to the buyer's artwork, fabric and fit, with artwork review, print testing and sample-first production in Dongguan, China. MOQ starts at 100 pieces.",
+        image:
+          "https://yauum.com/uploads/puff-print-hoodie-manufacturer/hero-puff-print-hoodie.webp",
+        inLanguage: "en",
+        audience: {
+          "@type": "BusinessAudience",
+          audienceType: "Streetwear labels, private label brands and sourcing teams",
+        },
+        areaServed: ["United States", "Europe", "Australia", "Middle East"],
+        isPartOf: { "@id": "https://yauum.com/#website" },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://yauum.com/puff-print-hoodie-manufacturer/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is the MOQ for custom puff print hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The MOQ starts at 100 pieces. The confirmed minimum depends on the hoodie fabric and colors, the number of graphics and placements, and the size split, and is stated after reviewing your artwork and brief.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How durable is puff print after washing?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Well-cured puff print on a suitable fabric holds up to regular washing when cared for properly. Durability is checked on the sample with stretch and wash tests rather than promised as a fixed number of washes.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is puff print the same as 3D puff embroidery?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. Puff print uses ink that expands with heat and feels soft. 3D puff embroidery stitches thread over a foam layer and feels firmer, with visible stitching. Both create raised logos but suit different artwork.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can puff print be done on dark hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. White and light puff inks on black or dark hoodies are common. On fabrics with polyester content, light inks are tested for dye migration before bulk printing.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How small can text or lines be in puff print?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Puff ink spreads as it rises, so very thin lines and small text can fill in. The practical limit depends on the ink, fabric and artwork, and is checked on a test print, where fine elements can be thickened or printed flat.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you match a puff print hoodie I already sell?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, from a physical hoodie or a tech pack with artwork files. We review the fabric, print size, placement and puff height, develop a sample and confirm it with you before bulk production.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I choose a puff print hoodie manufacturer?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Ask whether the factory tests puff print on your actual fabric, reviews artwork before printing and treats the approved sample as the bulk reference. Our guide to puff print hoodie supplier types in China covers vetting in more detail.",
             },
           },
         ],

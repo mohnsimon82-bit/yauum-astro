@@ -6,7 +6,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { blankHoodiesNoindex, zipUpHoodiesNoindex } from "./src/lib/indexing.mjs";
+import { blankHoodiesNoindex, puffPrintHoodiesNoindex, zipUpHoodiesNoindex } from "./src/lib/indexing.mjs";
 
 /**
  * sitemap 的 lastmod。
@@ -194,6 +194,7 @@ export default defineConfig({
       filter: (page) =>
         !page.endsWith("/thank-you/") &&
         !(blankHoodiesNoindex && page.endsWith("/blank-hoodies-manufacturer/")) &&
+        !(puffPrintHoodiesNoindex && page.endsWith("/puff-print-hoodie-manufacturer/")) &&
         !(zipUpHoodiesNoindex && page.endsWith("/zip-up-hoodie-manufacturer/")),
       serialize(item) {
         const lastmod = lastmodFor(item.url);
