@@ -1380,7 +1380,7 @@ const RAW_SEO: Record<string, SeoData> = {
         ],
         [
           "How long does sampling and production take?",
-          "Sampling commonly runs 7–15 working days per stage, covering lab dip, fit sample, and pre-production sample. Bulk production typically takes 25–45 days after sample approval, with peak season adding time. Ocean freight adds roughly 25–35 days depending on destination.",
+          "Sampling and production timing depend on the fabric, the fit and how many sample rounds are needed, so they are confirmed after the brief is reviewed; freight timing follows the shipping method you choose. Plan for lab dip, fit sample and pre-production sample stages, allow extra time in peak season, and build your calendar from the confirmed sample date.",
         ],
         [
           "What certifications should I look for in a hoodie manufacturer?",
