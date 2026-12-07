@@ -1448,7 +1448,7 @@ const RAW_SEO: Record<string, SeoData> = {
         ],
         [
           "How long does it take to produce a puff print hoodie sample?",
-          "Standard sampling runs about 7–15 days once fabric is in stock, depending on artwork complexity and the number of puff colors. Samples requiring custom fabric development or a new dye lot can take 15–25 days. Ask whether the sample room is in-house; outsourced puff screens add roughly a week to the cycle.",
+          "Sampling timing depends on fabric availability, artwork and the puff test, and is confirmed after your brief is reviewed. Share your artwork, fabric preference and target date so the sampling plan can be set.",
         ],
         [
           "How much does a custom puff print hoodie cost?",
