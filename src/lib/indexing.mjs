@@ -14,3 +14,11 @@ export const BLANK_HOODIES_INDEXING_ENABLED = false;
 
 /** Convenience inverse used by the SEO entry and the sitemap filter. */
 export const blankHoodiesNoindex = !BLANK_HOODIES_INDEXING_ENABLED;
+
+/**
+ * Same switch for /puff-print-hoodie-manufacturer/. Set to true when the page
+ * should be indexed; meta, sitemap and X-Robots-Tag follow automatically.
+ */
+export const PUFF_PRINT_HOODIES_INDEXING_ENABLED = false;
+
+export const puffPrintHoodiesNoindex = !PUFF_PRINT_HOODIES_INDEXING_ENABLED;

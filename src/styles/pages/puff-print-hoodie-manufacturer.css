@@ -1,0 +1,11 @@
+/* The technique-comparison table has five data columns; keep it readable
+   and let the shared .bh-table-wrap scroll it on narrow screens. */
+.bh-table--wide {
+  min-width: 980px;
+}
+
+@media (max-width: 640px) {
+  .bh-table--wide {
+    min-width: 920px;
+  }
+}
