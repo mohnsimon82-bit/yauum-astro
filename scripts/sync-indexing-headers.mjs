@@ -12,6 +12,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   blankHoodiesNoindex,
+  oversizedHoodiesNoindex,
   puffPrintHoodiesNoindex,
   zipUpHoodiesNoindex,
 } from "../src/lib/indexing.mjs";
@@ -34,6 +35,11 @@ const TARGETS = [
     path: "/zip-up-hoodie-manufacturer",
     marker: "zip-up-hoodie-manufacturer",
     noindex: zipUpHoodiesNoindex,
+  },
+  {
+    path: "/oversized-hoodie-manufacturer",
+    marker: "oversized-hoodie-manufacturer",
+    noindex: oversizedHoodiesNoindex,
   },
 ];
 

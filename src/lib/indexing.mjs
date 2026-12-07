@@ -39,3 +39,14 @@ export const zipUpHoodiesNoindex = !ZIP_UP_HOODIES_INDEXING_ENABLED;
 export const PUFF_PRINT_HOODIES_INDEXING_ENABLED = false;
 
 export const puffPrintHoodiesNoindex = !PUFF_PRINT_HOODIES_INDEXING_ENABLED;
+
+/**
+ * Single indexing switch for /oversized-hoodie-manufacturer/.
+ *
+ * Set OVERSIZED_HOODIES_INDEXING_ENABLED to true when the page should be
+ * indexed. Meta robots, sitemap exclusion and X-Robots-Tag all follow it.
+ */
+export const OVERSIZED_HOODIES_INDEXING_ENABLED = false;
+
+/** Convenience inverse used by the SEO entry and the sitemap filter. */
+export const oversizedHoodiesNoindex = !OVERSIZED_HOODIES_INDEXING_ENABLED;

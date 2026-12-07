@@ -17,6 +17,7 @@
 
 import {
   blankHoodiesNoindex,
+  oversizedHoodiesNoindex,
   puffPrintHoodiesNoindex,
   zipUpHoodiesNoindex,
 } from "./indexing.mjs";
@@ -712,6 +713,133 @@ const RAW_SEO: Record<string, SeoData> = {
             acceptedAnswer: {
               "@type": "Answer",
               text: "Ask whether the factory tests puff print on your actual fabric, reviews artwork before printing and treats the approved sample as the bulk reference. Our guide to puff print hoodie supplier types in China covers vetting in more detail.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  // Oversized hoodies: English-only and temporarily noindex. The three JSON-LD
+  // blocks are literal so the FAQ text stays identical to the visible FAQ.
+  "/oversized-hoodie-manufacturer/": {
+    title: "Oversized Hoodie Manufacturer: Custom Oversized Fits | Yauum",
+    description:
+      "Custom oversized hoodies with the fit built into the pattern: drop shoulder, body width, sleeve and hood to your spec. Sample-first. MOQ from 100 pcs.",
+    path: "/oversized-hoodie-manufacturer/",
+    ogType: "website",
+    ogImage: abs("/uploads/oversized-hoodie-manufacturer/hero-oversized-hoodie.webp"),
+    ogImageAlt:
+      "Oversized drop-shoulder hoodie on a model showing the wide body and dropped shoulder seam",
+    ogImageWidth: 1248,
+    ogImageHeight: 1248,
+    noindex: oversizedHoodiesNoindex,
+    robots: oversizedHoodiesNoindex ? "noindex, follow" : undefined,
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://yauum.com/oversized-hoodie-manufacturer/#breadcrumb",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://yauum.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hoodie Manufacturer",
+            item: "https://yauum.com/hoodie-manufacturer/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Oversized Hoodie Manufacturer",
+            item: "https://yauum.com/oversized-hoodie-manufacturer/",
+          },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://yauum.com/oversized-hoodie-manufacturer/#service",
+        name: "Custom Oversized Hoodie Manufacturing",
+        serviceType: "Oversized hoodie pattern development and manufacturing",
+        provider: { "@id": "https://yauum.com/#organization" },
+        url: "https://yauum.com/oversized-hoodie-manufacturer/",
+        description:
+          "Custom oversized, boxy and relaxed hoodies with the fit built into the pattern: shoulder drop, body width, sleeve and hood set to the buyer's measurements, with sample-first production in Dongguan, China. MOQ starts at 100 pieces.",
+        image:
+          "https://yauum.com/uploads/oversized-hoodie-manufacturer/hero-oversized-hoodie.webp",
+        inLanguage: "en",
+        audience: {
+          "@type": "BusinessAudience",
+          audienceType: "Streetwear labels, private label brands and sourcing teams",
+        },
+        areaServed: ["United States", "Europe", "Australia", "Middle East"],
+        isPartOf: { "@id": "https://yauum.com/#website" },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://yauum.com/oversized-hoodie-manufacturer/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is the MOQ for custom oversized hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The MOQ starts at 100 pieces. The confirmed minimum depends on fabric, hoodie colors, the number of fits and the size split, and is stated after reviewing your brief.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is an oversized hoodie just a regular hoodie in a bigger size?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. A true oversized hoodie has its own pattern: a dropped shoulder, wider body and longer sleeves, while the neck, hood opening and cuffs stay sized to the wearer. A regular hoodie sized up grows everywhere and hangs poorly.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the difference between oversized and boxy hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Both are wide through the body. Oversized hoodies are longer, usually hip length or below, with longer sleeves. Boxy hoodies are shorter and square, often cropped around the waist.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Which fabric weight works best for oversized hoodies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Fabric with enough weight and body to hold the shape works best, usually a heavier fleece or French terry. The right weight depends on season, the drape you want and your price point, and is confirmed on the sample.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you match an oversized hoodie I already sell?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Send the hoodie or its measurements and photos of the fit. We measure the key points, develop a pattern and fit sample and confirm it with you before bulk production.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How many sizes should an oversized hoodie range have?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Many oversized ranges run fewer sizes, such as S to XL, because the fit is already roomy. The right range depends on your customers and is set with you before sampling.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I compare oversized hoodie manufacturers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Compare factories on the same measurements, fabric and construction, and judge the fit sample on a real body. Our guide to oversized hoodie manufacturer types in China covers vetting in detail.",
             },
           },
         ],
