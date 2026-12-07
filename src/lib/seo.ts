@@ -1309,7 +1309,7 @@ const RAW_SEO: Record<string, SeoData> = {
         ],
         [
           "How long does fleece hoodie manufacturing and shipping take?",
-          "Typical timelines run 7 to 15 days for sampling, 30 to 45 days for bulk production after sample approval, and 25 to 35 days for sea freight to major ports. Air freight cuts shipping to roughly 5 to 10 days at a much higher cost. Peak season and fabric availability stretch these windows, so get your dates written into the order confirmation.",
+          "Sampling and production timing depend on the fleece, the fit, decoration and quantity, so they are confirmed after the brief is reviewed; freight timing follows the shipping method you choose. Peak season and fabric availability can stretch the schedule, so build your calendar from the confirmed sample date and get your dates written into the order confirmation.",
         ],
         [
           "What GSM fleece is best for hoodies?",
