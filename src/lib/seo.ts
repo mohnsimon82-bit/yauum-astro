@@ -1388,7 +1388,7 @@ const RAW_SEO: Record<string, SeoData> = {
         ],
         [
           "How long does production and shipping take for zip up hoodies?",
-          "Plan on about 7 to 15 days for sampling, 30 to 45 days for bulk production after sample approval, and 25 to 40 days of sea freight to North America or Europe. Air freight takes roughly 5 to 10 days. Add buffer around Chinese New Year, and add two to three weeks whenever a zipper tape or fabric color requires its own dye lot and lab dip approval.",
+          "Timing depends on the hoodie, fabric, trims and quantity, so sampling and production timing are confirmed after the brief is reviewed, and freight timing follows the shipping method you choose. Build your calendar from the confirmed sample date, allow extra time around Chinese New Year, and expect a custom zipper tape or fabric color to need its own dye lot and lab dip approval before cutting.",
         ],
         [
           "Do Chinese hoodie manufacturers support OEM and ODM?",
