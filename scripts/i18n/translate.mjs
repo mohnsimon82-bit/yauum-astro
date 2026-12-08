@@ -96,7 +96,12 @@ const GLOSSARY = {
     [/\bblogue\b/g, "blog"],
     [/\bvêtements de rue\b/gi, "streetwear"],
     [/\bmode de rue\b/gi, "streetwear"],
-    [/\bsweats? à capuche\b/gi, (match) => (match.toLowerCase().endsWith("s") ? "sweats à capuche" : "sweat à capuche")],
+    // 只按名词本身判断单复数（旧写法对整段 match 判断，match 总以 "capuche" 结尾，
+    // 于是复数 "sweats à capuche" 会被压成单数）。
+    [/\b(sweats?)\s+à capuche\b/gi, (match, noun) => {
+      const out = noun.toLowerCase().endsWith("s") ? "sweats à capuche" : "sweat à capuche";
+      return match[0] === match[0].toUpperCase() ? out[0].toUpperCase() + out.slice(1) : out;
+    }],
     [/\bmarque privée\b/gi, "marque privée"],
   ],
   es: [
